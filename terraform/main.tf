@@ -6,7 +6,8 @@ resource "aws_vpc" "main" {
   cidr_block = "192.168.2.0/24"
 
   tags = {
-    Name = "Drift-Demo-BOT"
+    Name      = "Drift-Demo-BOT"
+    yor_trace = "c798e122-e931-402f-bde9-d066fa1b6c9a"
   }
 }
 
@@ -14,7 +15,8 @@ resource "aws_s3_bucket" "drift_demo" {
   bucket = "aschnitzer-drift-detection-bot"
 
   tags = {
-    Name = "Drift-Demo-BOT"
+    Name      = "Drift-Demo-BOT"
+    yor_trace = "81731198-56b6-4d79-886f-8732095966c8"
   }
 }
 

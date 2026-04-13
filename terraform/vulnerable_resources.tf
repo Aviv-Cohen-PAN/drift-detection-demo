@@ -27,7 +27,8 @@ resource "aws_security_group" "vulnerable_sg" {
   }
 
   tags = {
-    Name = "Vulnerable-SG"
+    Name      = "Vulnerable-SG"
+    yor_trace = "20688154-73b3-4a7e-a741-9eb801c68898"
   }
 }
 
@@ -45,6 +46,9 @@ resource "aws_iam_policy" "vulnerable_policy" {
       },
     ]
   })
+  tags = {
+    yor_trace = "d7a4ef1f-237c-4801-b99a-c82290fc9811"
+  }
 }
 
 resource "aws_sqs_queue" "vulnerable_queue" {
@@ -59,7 +63,8 @@ resource "aws_sqs_queue" "vulnerable_queue" {
   sqs_managed_sse_enabled = false
 
   tags = {
-    Name = "Vulnerable-Queue"
+    Name      = "Vulnerable-Queue"
+    yor_trace = "449a3d9d-b5ca-4c8f-8fd6-adf5c6648b13"
   }
 }
 
